@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antariksh3D — अंतरिक्ष 3D | Interactive 3D Solar System</title>
+<meta name="description" content="Free open-source interactive 3D solar system explorer in Hindi and English.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <img src="assets/logo.svg" alt="" width="40" height="40">
+  <div>
+    <h1>Antariksh3D <span class="hi">अंतरिक्ष 3D</span></h1>
+    <p id="tagline">इंटरैक्टिव 3D सौरमंडल — ग्रह पर क्लिक करो, जानकारी जानो</p>
+  </div>
+  <button id="langToggle" type="button">English</button>
+</header>
+
+<main>
+  <section class="stage">
+    <canvas id="scene" aria-label="3D solar system canvas"></canvas>
+    <p class="scale-note" id="scaleNote">⚠️ आकार और दूरी असली अनुपात में नहीं हैं — देखने में आसानी के लिए छोटे-बड़े किए गए हैं।</p>
+  </section>
+
+  <aside class="panel">
+    <div class="controls">
+      <button id="pauseBtn" type="button">⏸ रोकें</button>
+      <label><span id="speedLabel">गति</span>
+        <input id="speed" type="range" min="0" max="100" value="30">
+      </label>
+      <label class="check"><input id="orbitsToggle" type="checkbox" checked> <span id="orbitsLabel">कक्षा रेखाएँ</span></label>
+      <label class="check"><input id="labelsToggle" type="checkbox" checked> <span id="labelsLabel">नाम</span></label>
+      <label class="check"><input id="plutoToggle" type="checkbox"> <span id="plutoLabel">प्लूटो (बौना ग्रह)</span></label>
+      <p class="hint" id="hint">खींचकर घुमाओ • स्क्रॉल से ज़ूम • ग्रह पर क्लिक करो</p>
+    </div>
+    <div id="info" class="info">
+      <h2 id="infoTitle">कोई ग्रह चुनो</h2>
+      <p id="infoBody">किसी ग्रह पर क्लिक करने से उसकी जानकारी यहाँ आएगी — व्यास, सूर्य से दूरी, परिक्रमा समय, चंद्रमा और एक मज़ेदार तथ्य।</p>
+      <dl id="infoFacts"></dl>
+    </div>
+    <nav id="planetList" aria-label="Planets"></nav>
+  </aside>
+</main>
+
+<footer>
+  <p>Antariksh3D — free &amp; open source (MIT). Data: NASA planetary fact sheets; moon counts as recognised by the IAU in 2025.</p>
+</footer>
+
+<script src="src/orbit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

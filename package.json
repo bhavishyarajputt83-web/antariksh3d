@@ -1,0 +1,14 @@
+{
+  "name": "antariksh3d",
+  "version": "0.1.0",
+  "description": "Free open-source interactive 3D solar system explorer in Hindi and English",
+  "license": "MIT",
+  "author": "Bhavishya Rajput",
+  "main": "src/orbit.js",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": ["solar-system", "3d", "astronomy", "hindi", "education", "space"],
+  "engines": { "node": ">=18" }
+}
